@@ -2,7 +2,7 @@
 
 我叫董程森（Chengsen Dong）。2015 年读初二时，我从一块 51 单片机开始自学编程。初三暑假，为了用手机控制五路灯带，我画了电路板、写了单片机程序，又用 App Inventor 做了安卓控制端。[那块灯带控制板](https://github.com/xddcore/WS2812B_Bluetooth_Controller)
 
-后来，我办起了公益电子编程社区「松果社区」，和同样喜欢动手的中学生交换制作心得。在 B 站，我用的名字是「松果俊」。离开工作台，我喜欢带着相机去徒步，也喜欢听音乐。
+后来，我办起了公益电子编程社区「松果社区」，和同样喜欢动手的中学生交换制作心得。在 B 站，我用的名字是「松果俊」。离开工作台，我喜欢带着相机去徒步，也喜欢听音乐。我把途中拍下的照片收在[摄影选集《沿途》](https://xddcore.github.io/photography/)里。
 
 「人生只有一次，先选热爱的。」在 2024 年《码客人生》的专访里，我聊了乔布斯对我的影响，也讲了从玩单片机到做产品的那九年。[读这篇专访](https://mp.weixin.qq.com/s/iTKKlPs8FXT69p2a8tlDmQ) · [我写的开发者故事](https://community.aijishu.com/a/1060000000448167)
 
@@ -12,7 +12,7 @@
 
 - **Zero Linux Board** · 为纪念学生时代做的 Linux 小电脑。49 × 49 mm 的核心板上放了全志 F1C200S 和 RP2040，后来又给它装上触屏和透明外壳。[硬件与移植笔记](https://github.com/xddcore/Zero_Linux_Board) · [看实机演示](https://www.bilibili.com/video/BV16h4y1Q7jv/)
 - **PineconePi Watch** · 大二做的物联网手表。我用排线连接 ESP32 和 STC8 所在的两块电路板，把心率和体温传感器装进表壳，通过 MQTT 上传读数。[电路、固件与制作记录](https://github.com/xddcore/PineconePiWatch)
-- **OpenNNA** · 本科毕设时，我在 Zynq-7020 上做神经网络加速器，研究怎么让同一套设计适应不同 FPGA 的资源规模。2022 年，我以第一作者发表了这项研究。后来的 OpenNNA 2.0 是用 C99 写的推理框架，手写数字识别示例可以在 PC 和 STM32 上运行。[初代设计](https://github.com/xddcore/OpenNNA) · [论文档案](https://knowledge.lancashire.ac.uk/id/eprint/42524/) · [2.0 框架与示例](https://github.com/xddcore/OpenNNA2.0)
+- **OpenNNA** · 本科毕设时，我在 Zynq-7020 上做神经网络加速器，研究怎么让同一套设计适应不同 FPGA 的资源规模。2022 年，我以第一作者发表了这项研究。后来的 OpenNNA 2.0 是用 C99 写的推理框架，手写数字识别示例可以在 PC 和 STM32 上运行。[初代设计](https://github.com/xddcore/OpenNNA) · [EBSCO 论文记录](https://openurl.ebsco.com/EPDB%3Agcd%3A12%3A427516/detailv2?sid=ebsco%3Aplink%3Acrawler-gcd&id=ebsco%3Agcd%3A156946849&crl=f&jrnl=14738031&link_origin=www.google.com) · [2.0 框架与示例](https://github.com/xddcore/OpenNNA2.0)
 
 ## 我做过的产品
 
