@@ -1,55 +1,32 @@
-<!--
- * @Author: Chengsen Dong 1034029664@qq.com
- * @Date: 2022-07-31 15:02:09
- * @LastEditors: Chengsen Dong 1034029664@qq.com
- * @LastEditTime: 2023-08-31 17:13:43
- * @FilePath: /xddcore/README.md
- * @Description: 这是默认设置,请设置`customMade`, 打开koroFileHeader查看配置 进行设置: https://github.com/OBKoro1/koro1FileHeader/wiki/%E9%85%8D%E7%BD%AE
--->
-### 👋关于我
-初二(2015年)开始自学电子编程的小菜鸟，对任何方向的电子编程有极大兴趣。喜欢摄影，徒步，音乐，写代码，鼓捣好玩的电子产品等。<br>
-想要获取更多?<br>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xddcore&layout=compact" alt="logo" height="160" align="right" style="margin: 5px; margin-bottom: 20px;" />
+# 你好，我是 xddcore 👋
 
-CSDN:[点我访问](https://blog.csdn.net/qq_36229876)<br>
-博客:[点我访问](http://xddcore.com/)<br>
-Bilibili:[点我访问](https://space.bilibili.com/12844784)<br>
-2千人电子编程交流QQ群:`481227232`<br>
+我叫 Chengsen Dong。2015 年读初二时，我开始自学电子和编程。现在还是喜欢自己画板子、写代码，把想做的小玩意儿做出来。放下烙铁和键盘，我喜欢摄影、徒步，也喜欢听音乐。
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=xddcore&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+[个人主页](https://xddcore.github.io/) · [B 站制作视频](https://space.bilibili.com/12844784) · [CSDN 技术笔记](https://blog.csdn.net/qq_36229876)
 
+## 我做过的东西
 
-### 🎓教育背景
-|学历|学校|时间|专业|注释|
-|:----:|:----:|:----:|:----:|:----:|
-|本科|北京理工大学|2019.09-2021.06|电子工程|大一均分 78/100，排名TOP5%。大二均分 88/100，排名第一|
-|本科|英国中央兰开夏大学|2021.09-2022.05|电子工程|大三均分 87/100，排名第一，获英国一等荣誉学位。获 Best APM in the EERE Cluster Award(对成绩的奖励，以奖励在学术和非学术表现方面的卓越和成就)。|
-|硕士|英国格拉斯哥大学|2022.09-2023.08|电气与电子工程| Merit Masters Degrees|
+- **Zero Linux Board** · 为纪念学生时代做的 Linux 小电脑。49 × 49 mm 的核心板上放了全志 F1C200S 和 RP2040，后来又给它装上触屏和透明外壳。[硬件与移植笔记](https://github.com/xddcore/Zero_Linux_Board) · [看实机演示](https://www.bilibili.com/video/BV16h4y1Q7jv/)
+- **PineconePi Watch** · 大二做的物联网手表。我用排线连接 ESP32 和 STC8 所在的两块电路板，把心率和体温传感器装进表壳，通过 MQTT 上传读数。[电路、固件与制作记录](https://github.com/xddcore/PineconePiWatch)
+- **OpenNNA 2.0** · 从本科毕设延伸出来的神经网络推理框架。我用 C99 实现了浮点和 8 位整数推理，仓库里有在 PC 和 STM32 上运行的手写数字识别示例。[框架与示例](https://github.com/xddcore/OpenNNA2.0)
 
-### 🧑‍💻工作经历
-|公司|职位|时间|注释|
-|:----:|:----:|:----:|:----:|
-|大疆创新|嵌入式系统工程师|2023.09 - 至今||
-|Sipeed|研发工程师(实习)|2020.03 - 2020.07||
-|英国中央兰开夏大学|科研助理|2022.05 - 2022.08||
+## 工作经历
 
-### 🗓当前动态(繁忙等级:低|更新时间:2023.8.31)
-|事项|优先级|时间|注释|
-|:----:|:----:|:----:|:----:|
-|-|-|-||
+- 2023.09 入职大疆创新，担任嵌入式系统工程师。
+- 2022.05–2022.08 在英国中央兰开夏大学担任科研助理。
+- 2020.03–2020.07 在 Sipeed 担任研发工程师（实习）。
 
+## 教育背景
 
-<!--
-**xddcore/xddcore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **英国格拉斯哥大学** · 电气与电子工程硕士，Merit（2022.09–2023.08）。
+- **英国中央兰开夏大学** · 电子工程本科，一等荣誉学位（2021.09–2022.05）。获 Best APM in the EERE Cluster Award。
+- **北京理工大学** · 电子工程本科阶段（2019.09–2021.06）。
 
-Here are some ideas to get you started:
+<details>
+<summary>本科阶段的成绩</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+大一均分 78/100，排名前 5%。大二均分 88/100，排名第一。大三均分 87/100，排名第一。
+
+</details>
+
+想一起聊电路、嵌入式或自己的制作项目，欢迎加入电子编程交流 QQ 群 `481227232`。
