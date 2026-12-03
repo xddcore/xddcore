@@ -13,6 +13,7 @@
 - **Zero Linux Board** · 为纪念学生时代做的 Linux 小电脑。49 × 49 mm 的核心板上放了全志 F1C200S 和 RP2040，后来又给它装上触屏和透明外壳。[硬件与移植笔记](https://github.com/xddcore/Zero_Linux_Board) · [看实机演示](https://www.bilibili.com/video/BV16h4y1Q7jv/)
 - **PineconePi Watch** · 大二做的物联网手表。我用排线连接 ESP32 和 STC8 所在的两块电路板，把心率和体温传感器装进表壳，通过 MQTT 上传读数。[电路、固件与制作记录](https://github.com/xddcore/PineconePiWatch)
 - **OpenNNA** · 本科毕设时，我在 Zynq-7020 上做神经网络加速器，研究怎么让同一套设计适应不同 FPGA 的资源规模。2022 年，我以第一作者发表了这项研究。后来的 OpenNNA 2.0 是用 C99 写的推理框架，手写数字识别示例可以在 PC 和 STM32 上运行。[初代设计](https://github.com/xddcore/OpenNNA) · [EBSCO 论文记录](https://openurl.ebsco.com/EPDB%3Agcd%3A12%3A427516/detailv2?sid=ebsco%3Aplink%3Acrawler-gcd&id=ebsco%3Agcd%3A156946849&crl=f&jrnl=14738031&link_origin=www.google.com) · [2.0 框架与示例](https://github.com/xddcore/OpenNNA2.0)
+- **松果派 PineconePi（2018–2019）** · 高中时，我做了 Nano 和 ONE 两块可以直接插进面包板的开发板。Nano 用的是 8051 单片机，ONE 搭载 Cortex-M4，支持 MicroPython。我也和社区伙伴一起在 ONE 上开发了 Pilot 飞控程序。[松果派项目仓库](https://github.com/PineconePi) · [看当年的视频回顾](https://www.bilibili.com/video/BV1s4411q7Zu/)
 
 ## 我做过的产品
 
